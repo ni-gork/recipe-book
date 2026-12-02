@@ -1,4 +1,4 @@
 # Recipe Book
 
 ## Recipes
-_Recipes coming soon._
+- [Pancakes](recipes/pancakes.md)
