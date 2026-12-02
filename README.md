@@ -1,4 +1,4 @@
 # Recipe Book
 
 ## Recipes
-_Recipes coming soon._
+_New recipes are added via pull requests._
